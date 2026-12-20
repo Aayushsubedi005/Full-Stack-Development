@@ -1,8 +1,0 @@
-# Protect database credentials
-config.php
-
-# Ignore uploaded images
-uploads/*
-
-# Keep the uploads folder in Git
-!uploads/.gitkeep
